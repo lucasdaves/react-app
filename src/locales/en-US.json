@@ -1,0 +1,37 @@
+{
+  "language": {
+    "ptBR": "Portuguese",
+    "enUS": "English"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "common": {
+    "greeting": "Hello, welcome!",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "errors": {
+    "required": "This field is required."
+  },
+  "home": {
+    "appTitle": "Design System",
+    "introCaption": "Our Product Foundation",
+    "introTitle": "Visual Foundation Prototype",
+    "introDesc": "Test page to validate color tokens, typography scale, local variable fonts, theme switching, and the Liquid Glass effect.",
+    "typoSection": "Typography Scale (Sans-serif)",
+    "fontSection": "Font Variations & Weights",
+    "surfaceSection": "Surface Variations (Containers)",
+    "componentsSection": "Components Example",
+    "typo": {
+      "h1": "Heading H1 (3xl to 4xl, Bold)",
+      "h2": "Heading H2 (2xl to 3xl, Semibold)",
+      "h3": "Heading H3 (xl, Medium)",
+      "body": "Standard body text (Base, Regular, Inter). Used for long paragraphs.",
+      "caption": "Caption / Auxiliary Text (Xs, Roboto Italic, Secondary)"
+    },
+    "cardExampleDesc": "Example of a financial dashboard card using Roboto for numbers and Inter for text.",
+    "cardExampleButton": "View Details"
+  }
+}

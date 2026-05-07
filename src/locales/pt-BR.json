@@ -1,0 +1,37 @@
+{
+  "language": {
+    "ptBR": "Português",
+    "enUS": "Inglês"
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Escuro"
+  },
+  "common": {
+    "greeting": "Olá, bem-vindo!",
+    "save": "Salvar",
+    "cancel": "Cancelar"
+  },
+  "errors": {
+    "required": "Este campo é obrigatório."
+  },
+  "home": {
+    "appTitle": "Design System",
+    "introCaption": "A Base do Nosso Produto",
+    "introTitle": "Protótipo de Fundação Visual",
+    "introDesc": "Página de teste para validar tokens de cores, escala tipográfica, fontes variáveis locais, mudança de tema e o efeito Liquid Glass.",
+    "typoSection": "Escala Tipográfica (Sans-serif)",
+    "fontSection": "Variações de Fonte e Pesos",
+    "surfaceSection": "Variações de Superfície (Containers)",
+    "componentsSection": "Exemplo de Componentes",
+    "typo": {
+      "h1": "Título H1 (3xl a 4xl, Bold)",
+      "h2": "Título H2 (2xl a 3xl, Semibold)",
+      "h3": "Título H3 (xl, Medium)",
+      "body": "Corpo de texto normal (Base, Regular, Inter). Usado para parágrafos longos.",
+      "caption": "Legenda / Texto Auxiliar (Xs, Roboto Italic, Secondary)"
+    },
+    "cardExampleDesc": "Exemplo de um card de dashboard financeiro usando Roboto para os números e Inter para o texto.",
+    "cardExampleButton": "Ver Detalhes"
+  }
+}

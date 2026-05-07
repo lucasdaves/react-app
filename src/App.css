@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "../build/web/variables.css";
+@import "./assets/fonts/fonts.css";
+
+@theme {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-tertiary: var(--tertiary);
+  --color-neutral: var(--neutral);
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+
+  --font-sans: var(--font-family-sans);
+  --font-roboto: var(--font-family-roboto);
+
+  --font-weight-light: var(--font-weight-light);
+  --font-weight-regular: var(--font-weight-regular);
+  --font-weight-medium: var(--font-weight-medium);
+  --font-weight-bold: var(--font-weight-bold);
+}
+
+:root {
+  --primary: var(--color-light-primary);
+  --secondary: var(--color-light-secondary);
+  --tertiary: var(--color-light-tertiary);
+  --neutral: var(--color-light-neutral);
+  --background: var(--color-light-background);
+  --surface: var(--color-light-surface);
+}
+
+.dark {
+  --primary: var(--color-dark-primary);
+  --secondary: var(--color-dark-secondary);
+  --tertiary: var(--color-dark-tertiary);
+  --neutral: var(--color-dark-neutral);
+  --background: var(--color-dark-background);
+  --surface: var(--color-dark-surface);
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-background text-neutral font-sans transition-colors duration-300;
+  }
+
+  *,
+  ::after,
+  ::before {
+    border-color: color-mix(in srgb, var(--neutral), transparent 85%);
+  }
+}

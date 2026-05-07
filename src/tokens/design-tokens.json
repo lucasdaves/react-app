@@ -1,0 +1,32 @@
+{
+  "color": {
+    "light": {
+      "primary": { "value": "#2563EB" },
+      "secondary": { "value": "#475569" },
+      "tertiary": { "value": "#BC4800" },
+      "neutral": { "value": "#0F172A" },
+      "background": { "value": "#E0E7FF" },
+      "surface": { "value": "#F8FAFC" }
+    },
+    "dark": {
+      "primary": { "value": "#3B82F6" },
+      "secondary": { "value": "#94A3B8" },
+      "tertiary": { "value": "#94A3B8" },
+      "neutral": { "value": "#F8FAFC" },
+      "background": { "value": "#0F172A" },
+      "surface": { "value": "#1E293B" }
+    }
+  },
+  "font": {
+    "family": {
+      "sans": { "value": "\"Inter\", ui-sans-serif, system-ui" },
+      "roboto": { "value": "\"Roboto\", sans-serif" }
+    },
+    "weight": {
+      "light": { "value": "300" },
+      "regular": { "value": "400" },
+      "medium": { "value": "500" },
+      "bold": { "value": "700" }
+    }
+  }
+}
